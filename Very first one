@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Trang web đầu tiên</title>
+</head>
+<body>
+  <h1>Xin chào!</h1>
+  <p>Đây là trang web đầu tiên của Thảo Hứa.</p>
+  <a href="https://google.com">Đi đến Google</a>
+</body>
+</html>
